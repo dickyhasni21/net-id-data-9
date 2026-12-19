@@ -1,0 +1,30 @@
+{
+  "title": "Ada Apa Dengan Cinta",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Ada Apa Dengan Cinta.mp4",
+  "segmentTime": 8,
+  "subtitles": [
+    {
+      "id": "indonesia_cc",
+      "lang": "id",
+      "label": "Indonesia (CC)",
+      "file": "subs/indonesia_cc.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 1489,
+      "default": true
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 1151,
+      "default": false
+    }
+  ],
+  "posterSource": "imdb:tt2829176",
+  "createdAt": "2026-12-19T13:49:41Z",
+  "imdbId": "tt2829176"
+}
